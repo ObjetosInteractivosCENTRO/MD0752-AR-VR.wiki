@@ -1,0 +1,13 @@
+## Apuntes de clase
+* [Clase 1](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/wiki/Clase-1)
+
+## Tareas
+* Tarea 1 
+  - [Realidad Aumentada Analógica](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/wiki/Tarea-1) (Deadline: **20 Febrero 2018**)
+
+## Trabajos Parciales
+* Mi primer AR (Deadline: **¿?**)
+* Mi primer VR (Deadline: **¿?**)
+
+## Proyecto Final
+* Aplicación AR/VR (Deadline: **¿?**)
