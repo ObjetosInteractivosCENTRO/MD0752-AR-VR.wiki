@@ -16,7 +16,7 @@ Imagen después del análisis:
 
 Estos fueron los primeros pasos que damos en _Computer Vision_ y que nos abrirán las puertas para comenzar a hacer proyectos más complicados de _AR/VR_.
 
-El código de la clase lo pueden encontrar en del [repositorio](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR) de la materia dentro de la carpeta:
+El código de la clase lo pueden encontrar en el [repositorio](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR) de la materia dentro de la carpeta:
 
 **_clase2/ColorVision_**
 
