@@ -1,5 +1,6 @@
 ## Apuntes de clase
 * [Clase 1](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/wiki/Clase-1)
+* [Clase 2](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/wiki/Clase-2)
 
 ## Tareas
 * Tarea 1 
