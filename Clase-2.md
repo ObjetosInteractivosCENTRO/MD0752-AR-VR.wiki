@@ -26,7 +26,90 @@ Para tener el código en sus computadoras recuerden hacer un _PULL_:
 git pull origin master
 ```
 
-Paralelamente, también aprendimos las _best practices_ en el desarrollo de scripts de C#.
+Paralelamente, también aprendimos las _best practices_ en el desarrollo en Unity con scripts de C#:
+
+1. Nuestros proyectos deben presentar el siguiente formato en la _Hierarchy_:
+
+![Unity](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/blob/master/clase_2/ColorVision/Support/3.png)
+
+2. Nuestros scripts de c# deben presentar e siguiente formato:
+
+```
+/*
+ *
+ * Nombre del script
+ * 
+ * 
+ * Breve descripción del script
+ * ¿Qué hace el script?
+ * 
+ * 
+ * Nombre del developer
+ * Fecha
+ *
+ */
 
 
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class NombreDelScript : MonoBehaviour {
+
+
+	/*
+	 *****************************************
+	 *****************************************
+	 * VARIABLES
+	 *****************************************
+	 *****************************************
+	 */
+
+	//En esta sección se encuentran todas la variables que necesitaremos en el script.
+
+
+	/*
+	*****************************************
+	*****************************************
+	* LIFE CYCLE METHODS
+	*****************************************
+	*****************************************
+	*/
+
+	// En esta sección se encuentrán los métodos esenciales
+	// que todo Script debe tener: Start(), Update() e Initialize()
+
+	// Este método se llama sólo una vez al iniciar nuestro programa
+	void Start () {
+		Initalize();
+	}
+
+	// Este método se llama cada frame
+	void Update () {
+	}
+
+	void Initalize(){
+	}
+
+
+
+	/*
+	 *****************************************
+	 *****************************************
+	 * METHODS
+	 *****************************************
+	 *****************************************
+	 */
+
+	// En esta sección se encuentran los métodos
+
+       void MiMetodo(){
+
+       }
+
+
+}
+
+```
 
