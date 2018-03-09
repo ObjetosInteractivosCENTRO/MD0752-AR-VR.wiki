@@ -32,7 +32,7 @@ Paralelamente, también aprendimos las _best practices_ en el desarrollo en Unit
 
 ![Unity](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/blob/master/clase_2/ColorVision/Support/3.png)
 
-2. Nuestros scripts de c# deben presentar el siguiente formato:
+2. Nuestros scripts de C# deben presentar el siguiente formato:
 
 ```
 /*
