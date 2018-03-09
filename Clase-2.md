@@ -6,9 +6,11 @@
 En la clase de hoy hicimos nuestro primer proyecto de **Realidad Aumentada**: le enseñamos a la computadora a identificar un determinado color y substituirlo en tiempo real por otro. 
 
 Imagen Original:
+
 ![Antes](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/blob/master/clase_2/ColorVision/Support/1.png)
 
 Imagen después del análisis:
+
 ![Despues](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/blob/master/clase_2/ColorVision/Support/2.png)
 
 
