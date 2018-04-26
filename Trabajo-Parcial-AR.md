@@ -1,0 +1,16 @@
+## Fecha de entrega
+
+10 de Mayo de 2018.
+
+## Requisitos de la Entrega
+
+1. Utilizar lo aprendido en clase para realizar una aplicación de AR:
+   - AR Camera
+   - Image Target (Dos o más *trackers* al mismo tiempo)
+   - Virtual Button
+   - Interacción cuando dos *trackers* se encuentren juntos.
+   - Interacción cuando dos *trackers* se encuentren separados.
+   - Interacción cuando solo se encuentre un *tracker*.
+   - 3D o 2D
+2. Descripción de la aplicación.
+2. Subir el código en *Github*
