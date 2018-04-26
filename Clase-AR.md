@@ -1,5 +1,5 @@
 ## Fecha
-25 de abril de 2018.
+26 de abril de 2018.
 
 ## Utilizando Vuforia
 
