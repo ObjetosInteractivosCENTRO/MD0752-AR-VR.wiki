@@ -4,7 +4,7 @@
 
 ## Requisitos de la Entrega
 
-1. Utilizar lo aprendido en clase para realizar una aplicación de AR:
+1. Utilizar lo aprendido en clase para realizar una aplicación de AR con las siguientes características:
    - AR Camera
    - Image Target (Dos o más *trackers* al mismo tiempo)
    - Virtual Button
