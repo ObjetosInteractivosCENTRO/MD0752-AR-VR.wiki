@@ -14,4 +14,5 @@
    - 3D o 2D
    - Trigger de animaciónes.
 2. Descripción de la aplicación.
-2. Subir el código en *Github*
+3. Subir el código en *Github*
+4. Compilar la aplicación en un dispositivo (iOS/Android)
