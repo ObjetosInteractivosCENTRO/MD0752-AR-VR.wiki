@@ -12,5 +12,6 @@
    - Interacción cuando dos *trackers* se encuentren separados.
    - Interacción cuando solo se encuentre un *tracker*.
    - 3D o 2D
+   - Trigger de animaciónes.
 2. Descripción de la aplicación.
 2. Subir el código en *Github*
