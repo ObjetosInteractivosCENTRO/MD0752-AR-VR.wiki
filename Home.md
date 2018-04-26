@@ -8,8 +8,8 @@
   - [Realidad Aumentada Analógica](https://github.com/ObjetosInteractivosCENTRO/MD0752-AR-VR/wiki/Tarea-1) (Deadline: **22 Febrero 2018**)
 
 ## Trabajos Parciales
-* Mi primer AR (Deadline: **¿?**)
-* Mi primer VR (Deadline: **¿?**)
+* AR (Deadline: **10 mayo 2018**)
+
 
 ## Proyecto Final
 * Aplicación AR/VR (Deadline: **¿?**)
